@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101010">
+<title>FIENDES FIENDE</title>
+<style>
+:root{color-scheme:dark;--bg:#101010;--fg:#e7e5e2;--muted:#858580;--line:#30302e;--red:#d75b52;--researcher:#a99cdb;--mono:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:13px/1.6 var(--mono)}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}a:focus-visible{outline:1px solid var(--red);outline-offset:4px}.wrap{max-width:900px;margin:0 auto;padding:64px 28px}.brand{font-family:Arial,Helvetica,sans-serif;font-size:clamp(36px,7vw,77px);font-weight:900;line-height:.95;letter-spacing:-.065em;margin-bottom:40px}.brand span{color:var(--red)}.archives{display:grid;gap:14px}.archive{border:1px solid var(--line)}.archive-title{display:flex;align-items:center;gap:12px;padding:15px 19px;background:#151515;border-bottom:1px solid var(--line);font-size:12px;font-weight:700;letter-spacing:.09em}.index{color:var(--red);font-weight:400}.archive-header,.archive-row{display:grid;grid-template-columns:minmax(0,1fr) 110px 138px;align-items:center;gap:14px;padding:13px 19px}.archive-header{font-size:10px;letter-spacing:.08em;color:var(--muted);border-bottom:1px solid var(--line)}.archive-row+.archive-row{border-top:1px solid var(--line)}.archive-row:hover{background:#161616}.record{min-width:0;overflow-wrap:anywhere}.record a{color:var(--fg);font-weight:600}.researchers{display:flex;flex-wrap:wrap;gap:5px 10px}.researcher{color:var(--researcher);white-space:nowrap}.score{font-variant-numeric:tabular-nums;font-weight:700}.score.critical{color:#ff6b6b}.score.high{color:#e79a61}.score.medium{color:#d6c17a}.score.low{color:#8eb99a}.score.none{color:var(--muted)}.hof .archive-header,.hof .archive-row{grid-template-columns:minmax(0,1fr) 138px}.empty{padding:18px 19px;color:var(--muted);font-size:11px}.archive-rows:has(.archive-row) + .empty{display:none}.archive-header>div:last-child{text-align:left}::selection{color:#101010;background:var(--red)}@media(max-width:520px){.wrap{padding:42px 14px}.brand{margin-bottom:28px}.archive-header,.archive-row{grid-template-columns:minmax(0,1fr) 58px 93px;gap:8px;padding:12px 11px}.archive-title{padding:13px 11px}.hof .archive-header,.hof .archive-row{grid-template-columns:minmax(0,1fr) 93px}.archive-header{font-size:9px;letter-spacing:0}.archive-row{font-size:11px}.empty{padding:14px 11px}}
+.researcher.r001{color:#78b9d6}.researcher.r002{color:#b4a0e8}.researcher-key{display:flex;flex-wrap:wrap;gap:8px 24px;padding:0 0 18px;font-size:12px;color:var(--muted)}.researcher-key>div{scroll-margin-top:20px}.researcher-key>div:target{color:var(--fg)}.researcher-key .researcher{font-weight:700;margin-right:8px}.record .product{font-size:11px;font-weight:400;color:var(--muted);margin-top:2px}.score a{color:inherit}.score small{display:block;font-size:9px;font-weight:400;letter-spacing:.04em;text-transform:uppercase}@media(max-width:520px){.researcher-key{font-size:11px;gap:6px 14px}.record .product{font-size:10px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand" role="heading" aria-level="1">FIENDES FIENDE<span>.</span></div>
+  <div class="researcher-key" aria-label="Researchers">
+    <div id="researcher-001"><span class="researcher r001">#001</span>Umut Kayra Doğan</div>
+    <div id="researcher-002"><span class="researcher r002">#002</span>Kaan Özbek</div>
+  </div>
+  <div class="archives">
+    <div class="archive cve" id="cve-archive">
+      <div class="archive-title" role="heading" aria-level="2"><span class="index">01 /</span> CVE ARCHIVE</div>
+      <div class="archive-header"><div>CVE ID</div><div>CVSS</div><div>RESEARCHER ID</div></div>
+      <div class="archive-rows">
+        <div class="archive-row">
+          <div class="record"><a href="https://www.cve.org/CVERecord?id=CVE-2026-13138" target="_blank" rel="noopener noreferrer">CVE-2026-13138</a><div class="product">Biletiva / Improper authorization</div></div>
+          <div class="score high"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-13138" target="_blank" rel="noopener noreferrer" title="CVSS v3.1 · TR-CERT">8.6<small>high</small></a></div>
+          <div class="researchers"><a class="researcher r001" href="#researcher-001" title="Umut Kayra Doğan">#001</a></div>
+        </div>
+        <div class="archive-row">
+          <div class="record"><a href="https://www.cve.org/CVERecord?id=CVE-2026-112163" target="_blank" rel="noopener noreferrer">CVE-2026-112163</a><div class="product">BulutTahsilat / XSS</div></div>
+          <div class="score medium"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-112163" target="_blank" rel="noopener noreferrer" title="CVSS v3.1 · TR-CERT">4.7<small>medium</small></a></div>
+          <div class="researchers"><a class="researcher r001" href="#researcher-001" title="Umut Kayra Doğan">#001</a></div>
+        </div>
+        <div class="archive-row">
+          <div class="record"><a href="https://www.cve.org/CVERecord?id=CVE-2026-111968" target="_blank" rel="noopener noreferrer">CVE-2026-111968</a><div class="product">Mail Subscribe List / CSRF</div></div>
+          <div class="score medium"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-111968" target="_blank" rel="noopener noreferrer" title="CVSS v3.1 · CISA-ADP">4.3<small>medium</small></a></div>
+          <div class="researchers"><a class="researcher r002" href="#researcher-002" title="Kaan Özbek">#002</a></div>
+        </div>
+        <div class="archive-row">
+          <div class="record"><a href="https://www.cve.org/CVERecord?id=CVE-2026-87973" target="_blank" rel="noopener noreferrer">CVE-2026-87973</a><div class="product">If-So Dynamic Content / Stored XSS</div></div>
+          <div class="score low"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-87973" target="_blank" rel="noopener noreferrer" title="CVSS v3.1 · CISA-ADP">3.1<small>low</small></a></div>
+          <div class="researchers"><a class="researcher r002" href="#researcher-002" title="Kaan Özbek">#002</a></div>
+        </div>
+        <div class="archive-row">
+          <div class="record"><a href="https://www.cve.org/CVERecord?id=CVE-2026-92423" target="_blank" rel="noopener noreferrer">CVE-2026-92423</a><div class="product">Meow Gallery / Information disclosure</div></div>
+          <div class="score low"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-92423" target="_blank" rel="noopener noreferrer" title="CVSS v3.1 · CISA-ADP">2.7<small>low</small></a></div>
+          <div class="researchers"><a class="researcher r002" href="#researcher-002" title="Kaan Özbek">#002</a></div>
+        </div>
+        <!--  
+        <div class="archive-row">
+          <div class="record"><a href="https://www.cve.org/CVERecord?id=CVE-YYYY-NNNN" target="_blank" rel="noopener noreferrer">CVE-YYYY-NNNN</a></div>
+          <div class="score high" title="CVSS v3.1">7.5</div>
+          <div class="researchers"><a class="researcher" href="https://github.com/USERNAME" target="_blank" rel="noopener noreferrer" title="Researcher name">#001</a></div>
+        </div>
+        -->
+      </div>
+      <div class="empty">No CVE records yet.</div>
+    </div>
+    <div class="archive hof" id="hall-of-fame-archive">
+      <div class="archive-title" role="heading" aria-level="2"><span class="index">02 /</span> HALL OF FAME ARCHIVE</div>
+      <div class="archive-header"><div>ORGANIZATION / LINK</div><div>RESEARCHER ID</div></div>
+      <div class="archive-rows">
+        <div class="archive-row">
+          <div class="record"><a href="https://www.arcelikglobal.com/en/vulnerability-disclosure-hall-of-fame/2026-vulnerability-disclosure-hall-of-fame/" target="_blank" rel="noopener noreferrer">Arçelik Global ↗</a><div class="product">2026</div></div>
+          <div class="researchers"><a class="researcher r001" href="#researcher-001" title="Umut Kayra Doğan">#001</a></div>
+        </div>
+        <div class="archive-row">
+          <div class="record"><a href="https://www.achmea.nl/en/responsible-disclosure/hall-of-fame" target="_blank" rel="noopener noreferrer">Achmea ↗</a><div class="product">2026</div></div>
+          <div class="researchers"><a class="researcher r001" href="#researcher-001" title="Umut Kayra Doğan">#001</a></div>
+        </div>
+        <!--  
+        <div class="archive-row">
+          <div class="record"><a href="https://example.com/security/acknowledgements" target="_blank" rel="noopener noreferrer">Organization name</a></div>
+          <div class="researchers"><a class="researcher" href="https://github.com/USERNAME" target="_blank" rel="noopener noreferrer" title="Researcher name">#001</a></div>
+        </div>
+        -->
+      </div>
+      <div class="empty">No Hall of Fame records yet.</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
